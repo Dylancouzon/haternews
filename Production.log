@@ -1,0 +1,14 @@
+green 12544930 6272465
+exact 200 {"result":{"count":6272465},"status":"ok","time":0.785284433}
+200 {"months":237,"items":49485205,"comments":42755050,"candidates":6272465}
+Uber for dogs 31.07 31.07 707 None [48641140]
+social media for agents 36.86 36.86 836 google/gemini-2.5-flash-lite [43676534]
+AI browser 28.7 58.99 1348 google/gemini-2.5-flash-lite [44290186]
+a smart fridge 44.41 44.41 343 None [45744051]
+JavaScript framework 48.48 76.35 1281 google/gemini-2.5-flash-lite [9619784]
+QR code menus 34.35 45.49 1188 google/gemini-2.5-flash-lite [28695147]
+AI meeting notes 36.85 57.62 1338 google/gemini-2.5-flash-lite [44452777]
+recipe sharing 44.88 79.15 1235 google/gemini-2.5-flash-lite [39294004]
+a coffee subscription 56.96 98.91 1363 google/gemini-2.5-flash-lite [34728876]
+electric scooters 43.21 79.63 1291 google/gemini-2.5-flash-lite [38312339]
+median [40.035, 58.305, 1258.0]

@@ -1,0 +1,668 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Hater News / Field test</title>
+<style>body{font:17px/1.47 system-ui;color:#241f19;background:#f7f4ec;max-width:1120px;margin:4vw auto;padding:16px}h1{letter-spacing:-.06em;font-size:clamp(40px,6vw,80px);line-height:1;margin:20px 0}header{max-width:760px}small,button,b{font:bold 13px monospace}button{background:none;padding:10px;border:1px solid;border-radius:8px;cursor:pointer}button.active,mark{background:#ff6636}article{margin:36px 0;border-top:2px solid;padding-top:16px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}div{background:#fff;border:1px solid;padding:16px;border-radius:9px;overflow-wrap:anywhere}a{color:inherit;text-decoration-color:#f64}h2{margin-top:6px;letter-spacing:-.04em;line-height:1.2}b{display:block;margin-top:12px}.win{background:#ffdcbd}</style>
+<header><small>H↓ / HATER NEWS &nbsp; FIELD TEST</small><h1>Did the joke land?</h1>
+<p>60 unseen YC pitches. Qdrant hybrid search found 13 specific jabs, keyword search found 11, and the old app found 3. <mark>19 pitches had one in either new pick.</mark> Only 7 had a clear, specific joke in either. Those combined counts assume a reader chooses well.</p>
+<p>Fable 5.2 judged unique replies in shuffled order without system names. Each received separate specificity and humor grades from 0 to 2. A jab needs specificity 2 and humor ≥1. A clear joke needs both 2. One model’s opinion, no human votes. Missing replies count as misses.</p>
+<p>Seed 4413 sampled 50 YC listings before 2025 and 50 from 2025–26. We used 40 for tuning and reserved these 60. The old app used a smaller index. Both new paths use the same 2,519,012 excerpts. Click a company or a date to check the source.</p></header>
+<nav><button class=active data-mode=all>All 60</button> <button data-mode=win>Specific jabs</button> <button data-mode=joke>Clear jokes</button> <button data-mode=miss>Misses</button></nav>
+<article class="all winset "><small>01 / <a href="https://www.ycombinator.com/companies/reason">Reason</a> · Fall 2026 · Qdrant 45.03 ms · HTTP 97 ms</small><h2>Reason is world&#x27;s most effective agent on cost per task</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Would be great if everyone starts reporting cost per task alongside eval scores, especially in a world where you can spend arbitrary test-time compute.</p><a href="https://news.ycombinator.com/item?id=47881120">2026-04-23 ↗</a><b>Specificity 2 · Humor 0</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Cost per task as a metric is a bit ridiculous because there are so many types of tasks.</p><a href="https://news.ycombinator.com/item?id=48988520">2026-07-21 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>02 / <a href="https://www.ycombinator.com/companies/jiga">Jiga</a> · Winter 2021 · Qdrant 43.02 ms · HTTP 87 ms</small><h2>Source better parts by partnering directly with vetted manufacturers</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>And you can typically only afford to partner with one or two camera manufacturers, whereas in this case all that overhead is gone and you can just use the device directly.</p><a href="https://news.ycombinator.com/item?id=16001377">2017-12-24 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Sounds like a manufacturing (or sourced part) problem for a few of the phones.</p><a href="https://news.ycombinator.com/item?id=679110">2009-06-29 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>03 / <a href="https://www.ycombinator.com/companies/fibo">Fibo</a> · Winter 2017 · Qdrant 56.69 ms · HTTP 96 ms</small><h2>SaaS calendar and messaging for SMBs</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Point made was about SaaS companies selling ERP in the general sense. Otherwise I agree - nosy of the times SMBs don’t need SaaS.</p><a href="https://news.ycombinator.com/item?id=46896705">2026-02-05 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>It&#x27;s ridiculous that messages marked as spam show up on the calendar, but now we know.</p><a href="https://news.ycombinator.com/item?id=20874059">2019-09-04 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset "><small>04 / <a href="https://www.ycombinator.com/companies/strong-compute">Strong Compute</a> · Winter 2022 · Qdrant 33.99 ms · HTTP 76 ms</small><h2>10x-1000x faster compute for Neural Network training</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class="win"><small>Keywords</small>
+<p>You make code 10x 1000x faster by changing the algorithm or data layout that you use instead of just emitting different instructions for the same higher level code.</p><a href="https://news.ycombinator.com/item?id=13079265">2016-12-01 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>If we throw an order of magnitude more compute than that at a neural network and train it for 20 years, why wouldn&#x27;t that give us a general intelligence?</p><a href="https://news.ycombinator.com/item?id=17091114">2018-05-17 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>05 / <a href="https://www.ycombinator.com/companies/awen">awen</a> · Winter 2025 · Qdrant 37.27 ms · HTTP 80 ms</small><h2>awen translates intent into exceptional visuals through conversation</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>His English is poor and my German is rustier than a tetanus factory, but with the help of Google Translate we were able to stumble through a conversation.</p><a href="https://news.ycombinator.com/item?id=10106073">2015-08-23 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Except that both American Airlines and Zappos ignore the fact that clearer visual design translates to moving more shore and selling airline tickets.</p><a href="https://news.ycombinator.com/item?id=1174913">2010-03-08 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>06 / <a href="https://www.ycombinator.com/companies/zaplar">Zaplar</a> · Summer 2026 · Qdrant 51.03 ms · HTTP 88 ms</small><h2>Agentic Hotel Operating System</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>I never use travel agents for standard things (hotels/flights/cars) and only hire them for long, complex itineraries (2 countries, 8 cities in Asia over 4 weeks, etc.).</p><a href="https://news.ycombinator.com/item?id=6253739">2013-08-21 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I never use travel agents for standard things (hotels/flights/cars) and only hire them for long, complex itineraries (2 countries, 8 cities in Asia over 4 weeks, etc.).</p><a href="https://news.ycombinator.com/item?id=6253739">2013-08-21 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>07 / <a href="https://www.ycombinator.com/companies/duffel">Duffel</a> · Summer 2018 · Qdrant 34.29 ms · HTTP 72 ms</small><h2>The complete toolkit to sell travel.</h2><section>
+<div class=""><small>Original</small>
+<p>Eurorail is a complete waste of money. The companies who sell it in the US are there to screw you over.</p><a href="https://news.ycombinator.com/item?id=9673808">2015-06-07 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>Eurorail is a complete waste of money. The companies who sell it in the US are there to screw you over.</p><a href="https://news.ycombinator.com/item?id=9673808">2015-06-07 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Eurorail is a complete waste of money. The companies who sell it in the US are there to screw you over.</p><a href="https://news.ycombinator.com/item?id=9673808">2015-06-07 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset "><small>08 / <a href="https://www.ycombinator.com/companies/instapainting">Instapainting</a> · Winter 2011 · Qdrant 36.12 ms · HTTP 75 ms</small><h2>Custom-made artwork from artists e-commerce marketplace.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Zazzle took down almost every parody shirt I&#x27;ve ever made - even ones with custom artwork.</p><a href="https://news.ycombinator.com/item?id=6306904">2013-08-31 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I work for an e-commerce company in Canada. Essentially a glorified custom shopify site.</p><a href="https://news.ycombinator.com/item?id=15257853">2017-09-15 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>09 / <a href="https://www.ycombinator.com/companies/voquill">Voquill</a> · Spring 2026 · Qdrant 64.62 ms · HTTP 101 ms</small><h2>The agentic OS for medical labs</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>I somewhat get why you&#x27;d build such a system when on the other side you&#x27;ve got pharma and labs pulling for useless medication and tests through doctor presents and &quot;seminars&quot;.</p><a href="https://news.ycombinator.com/item?id=35307571">2023-03-25 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I genuinely think that an &quot;agentic&quot; (I hate that word) OS would be incredibly useful.</p><a href="https://news.ycombinator.com/item?id=46856554">2026-02-02 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset "><small>10 / <a href="https://www.ycombinator.com/companies/partnerhq">PartnerHQ</a> · Winter 2024 · Qdrant 35.06 ms · HTTP 73 ms</small><h2>A marketplace for B2B businesses to buy warm intros.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Finally, Skype has the potential to scale well into MicroSoft&#x27;s core B2B business model.</p><a href="https://news.ycombinator.com/item?id=2532097">2011-05-10 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>wait till you find about B2B procurement marketplaces... ya&#x27;ll this stuff exists</p><a href="https://news.ycombinator.com/item?id=46819159">2026-01-30 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>11 / <a href="https://www.ycombinator.com/companies/beluga">Beluga</a> · Spring 2025 · Qdrant 37.21 ms · HTTP 73 ms</small><h2>Creator marketing that scales like paid ads</h2><section>
+<div class=""><small>Original</small>
+<p>I paid for Premium Lite because I hate ads, wanted to support creators and and price was decent.</p><a href="https://news.ycombinator.com/item?id=37869529">2023-10-13 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>The barrier to being a creator on youtube getting paid is much higher than it was in 2015. The minimums insure most will never make it as google takes 100% of those ads.</p><a href="https://news.ycombinator.com/item?id=28573475">2021-09-18 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I paid for Premium Lite because I hate ads, wanted to support creators and and price was decent.</p><a href="https://news.ycombinator.com/item?id=37869529">2023-10-13 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset "><small>12 / <a href="https://www.ycombinator.com/companies/nimblerx">NimbleRx</a> · Winter 2015 · Qdrant 31.25 ms · HTTP 66 ms</small><h2>On-demand prescription delivery.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Why do we still have to pick prescriptions up? We have pizza delivery — why not for medicines?</p><a href="https://news.ycombinator.com/item?id=15840150">2017-12-03 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Why do we still have to pick prescriptions up? We have pizza delivery — why not for medicines?</p><a href="https://news.ycombinator.com/item?id=15840150">2017-12-03 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>13 / <a href="https://www.ycombinator.com/companies/artificial-societies">Artificial Societies</a> · Winter 2025 · Qdrant 30.85 ms · HTTP 70 ms</small><h2>Foundational model of human societies for consequential decisions</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Rudin) seems more like an editorial on the risks of using AI for consequential decisions.</p><a href="https://news.ycombinator.com/item?id=34098865">2022-12-22 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>So yes, her role &#x27;should have been&#x27; to keep the lights on, and definitely not make consequential decisions as such, so why on earth is she doing it?</p><a href="https://news.ycombinator.com/item?id=19959950">2019-05-20 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>14 / <a href="https://www.ycombinator.com/companies/careforce">Careforce</a> · Fall 2024 · Qdrant 31.93 ms · HTTP 71 ms</small><h2>AI Workers for Healthcare Orgs to Find, Call &amp; Schedule More Patients.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>This is filtering out workers who should be filtered out of the healthcare labor pool, workers who would be in close proximity to patients.</p><a href="https://news.ycombinator.com/item?id=28475691">2021-09-09 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>This is filtering out workers who should be filtered out of the healthcare labor pool, workers who would be in close proximity to patients.</p><a href="https://news.ycombinator.com/item?id=28475691">2021-09-09 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset "><small>15 / <a href="https://www.ycombinator.com/companies/phases">Phases</a> · Summer 2025 · Qdrant 29.04 ms · HTTP 64 ms</small><h2>AI for the physical world</h2><section>
+<div class="win"><small>Original</small>
+<p>People could retreat to the physical world where AI is useless.</p><a href="https://news.ycombinator.com/item?id=35206868">2023-03-18 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+<div class="win"><small>Keywords</small>
+<p>If AI was capable of building physical things and carrying out physical tasks in the real world, no one would probably complain.</p><a href="https://news.ycombinator.com/item?id=34785591">2023-02-14 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Instead of yet another chat interface, you can have AI generate content that exists in the physical world – artwork, poems, todo lists, custom receipts, etc.</p><a href="https://news.ycombinator.com/item?id=42780403">2025-01-21 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>16 / <a href="https://www.ycombinator.com/companies/weave-3">Weave</a> · Winter 2025 · Qdrant 28.46 ms · HTTP 68 ms</small><h2>Weave builds models to observe and route token spend for engineering.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>CMPSBL is operating more like a cognitive OS: it provides persistence (memory), observability, defense, multi-model routing, and a self-improvement cycle for AI systems.</p><a href="https://news.ycombinator.com/item?id=46772194">2026-01-26 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>i found it great, really useful to track token spending per model</p><a href="https://news.ycombinator.com/item?id=49173424">2026-08-04 ↗</a><b>Specificity 2 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset "><small>17 / <a href="https://www.ycombinator.com/companies/milkrun">MilkRun</a> · Summer 2020 · Qdrant 34.47 ms · HTTP 70 ms</small><h2>Get Food From Farmers, Delivered.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Now we can add farmers who wouldn&#x27;t even eat the food they bring to market to that list.</p><a href="https://news.ycombinator.com/item?id=988315">2009-12-10 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Who wants to buy food from the local farmer when there&#x27;s ample free food from relief programs.</p><a href="https://news.ycombinator.com/item?id=13849171">2017-03-12 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>18 / <a href="https://www.ycombinator.com/companies/proprio-robotics">Proprio Robotics</a> · Summer 2026 · Qdrant 36.11 ms · HTTP 72 ms</small><h2>Robots to maintain and assemble data centers</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class="win"><small>Keywords</small>
+<p>What if you had a fleet of Optimus robots up there who would actually operate a TSMC in space and they would maintain the data centers in space?</p><a href="https://news.ycombinator.com/item?id=46866177">2026-02-03 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>What if you had a fleet of Optimus robots up there who would actually operate a TSMC in space and they would maintain the data centers in space?</p><a href="https://news.ycombinator.com/item?id=46866177">2026-02-03 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+</section></article>
+<article class="all missset "><small>19 / <a href="https://www.ycombinator.com/companies/fitnessai">FitnessAI</a> · Winter 2020 · Qdrant 29.92 ms · HTTP 65 ms</small><h2>App offering AI powered workout plans with anytime access to coaches</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>I like to think of it not as &quot;computer program with extra steps&quot; but rather &quot;service I can access from anywhere/anytime using any device with added privacy and control&quot;.</p><a href="https://news.ycombinator.com/item?id=43035835">2025-02-13 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Strava&#x27;s analytics and workout planning features are basically useless.</p><a href="https://news.ycombinator.com/item?id=34374444">2023-01-13 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>20 / <a href="https://www.ycombinator.com/companies/sava-trust-company">Sava Trust Company</a> · Fall 2025 · Qdrant 47.58 ms · HTTP 81 ms</small><h2>Building the future of trusts</h2><section>
+<div class=""><small>Original</small>
+<p>how to loose trust of future c level executives: speedrun. Seriously, who would work there after that?</p><a href="https://news.ycombinator.com/item?id=42500746">2024-12-24 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>Why would you trust some corporation to look after your content into the future.</p><a href="https://news.ycombinator.com/item?id=20174953">2019-06-13 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I wouldn&#x27;t trust a taxi driver&#x27;s predictions about the future of economics and society, why would I trust some database developer&#x27;s?</p><a href="https://news.ycombinator.com/item?id=44922328">2025-08-16 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>21 / <a href="https://www.ycombinator.com/companies/aktoria-robotics">Aktoria Robotics</a> · Summer 2026 · Qdrant 27.36 ms · HTTP 61 ms</small><h2>Human as API for robots</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Why would they pay the per-job API charge for RoboMario when an actual sweatshop worker is cheaper than the first-world electricity to run the server farm?</p><a href="https://news.ycombinator.com/item?id=39041501">2024-01-18 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Makes me want to get off the sidelines and build robotics on your API. (I have startup hyperactivity lol)</p><a href="https://news.ycombinator.com/item?id=32309369">2022-08-01 ↗</a><b>Specificity 2 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>22 / <a href="https://www.ycombinator.com/companies/cone">Cone</a> · Summer 2022 · Qdrant 37.18 ms · HTTP 74 ms</small><h2>Work operating system for professional service businesses</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>NoOps means that application developers will never have to speak with an operations professional again.</p><a href="https://news.ycombinator.com/item?id=14892241">2017-07-31 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I’m doing a (free) operating system (just a hobby, won’t be big and professional like gnu)</p><a href="https://news.ycombinator.com/item?id=14178192">2017-04-23 ↗</a><b>Specificity 1 · Humor 2</b>
+</div>
+</section></article>
+<article class="all missset "><small>23 / <a href="https://www.ycombinator.com/companies/exonic">Exonic</a> · Fall 2025 · Qdrant 31.02 ms · HTTP 68 ms</small><h2>Exonic is an AI-native cell and gene therapeutics company.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Conversely, insertion of random garbage in the middle of a an exon does not delete anything so it&#x27;s not &#x27;degenerative&#x27;?</p><a href="https://news.ycombinator.com/item?id=25109368">2020-11-16 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>So any gene editing of a cell that ends up somewhere else, but with human components, is good.</p><a href="https://news.ycombinator.com/item?id=19638574">2019-04-11 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset "><small>24 / <a href="https://www.ycombinator.com/companies/unisson">Unisson</a> · Winter 2026 · Qdrant 22.92 ms · HTTP 62 ms</small><h2>AI agents that automate B2B software implementation</h2><section>
+<div class=""><small>Original</small>
+<p>AI Engineer to Software Engineer: Humans writing code is a waste of time, you can only hope to add value by designing agentic workflows</p><a href="https://news.ycombinator.com/item?id=46576109">2026-01-11 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>Obviously the missing part (which we already have for software and math) is that we need agents to be able to run automated loops in the real world.</p><a href="https://news.ycombinator.com/item?id=49316559">2026-08-16 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>The exciting thing about AI is precisely that it&#x27;ll let software move beyond Yet Another B2B SaaS and into doing useful things in the real world.</p><a href="https://news.ycombinator.com/item?id=49381496">2026-08-20 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>25 / <a href="https://www.ycombinator.com/companies/paloma">Paloma</a> · Summer 2025 · Qdrant 29.6 ms · HTTP 66 ms</small><h2>AI-native custom software + data analytics for real economy operations</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Just use the native FaaS/Data/Analytics.</p><a href="https://news.ycombinator.com/item?id=18638889">2018-12-09 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Yet another testament the software is eating the world. What we are seeing is a proof of it - startups get real-world big data analytics.</p><a href="https://news.ycombinator.com/item?id=6944050">2013-12-20 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>26 / <a href="https://www.ycombinator.com/companies/axelrod">Axelrod</a> · Summer 2026 · Qdrant 13.12 ms · HTTP 43 ms</small><h2>Hotels that run themselves</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Why can’t hotels just do this themselves?</p><a href="https://news.ycombinator.com/item?id=23016622">2020-04-29 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>The worst thing about hotel rates is the hotels themselves basically force you to go through a third party unless you want to pay their insane markups.</p><a href="https://news.ycombinator.com/item?id=30673359">2022-03-14 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>27 / <a href="https://www.ycombinator.com/companies/pay-swifter">Pay Swifter</a> · Winter 2020 · Qdrant 37.95 ms · HTTP 69 ms</small><h2>Stripe for Cannabis</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Please tell me what your plan is to support legal cannabis.</p><a href="https://news.ycombinator.com/item?id=21023492">2019-09-20 ↗</a><b>Specificity 2 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Yet another dangerous cannabis dealer apprehended.</p><a href="https://news.ycombinator.com/item?id=16844801">2018-04-15 ↗</a><b>Specificity 1 · Humor 2</b>
+</div>
+</section></article>
+<article class="all missset "><small>28 / <a href="https://www.ycombinator.com/companies/stackmachine">StackMachine</a> · Summer 2013 · Qdrant 33.47 ms · HTTP 68 ms</small><h2>Instant sandboxed server environments</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>MU servers tend to function somewhere between glorified Discord servers and sandbox programming environments.</p><a href="https://news.ycombinator.com/item?id=49353798">2026-08-18 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>MU servers tend to function somewhere between glorified Discord servers and sandbox programming environments.</p><a href="https://news.ycombinator.com/item?id=49353798">2026-08-18 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset "><small>29 / <a href="https://www.ycombinator.com/companies/encarte">Canopy (was Encarte)</a> · Winter 2019 · Qdrant 30.84 ms · HTTP 67 ms</small><h2>Encarte is building 1-click checkout for all online stores.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>At the dominant pharmacy/convenience store in my area (Shoppers Drug Mart), it can take up to 12 clicks to self-checkout, depending on what garbage they&#x27;re upselling on the day.</p><a href="https://news.ycombinator.com/item?id=42724546">2025-01-16 ↗</a><b>Specificity 1 · Humor 2</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>One click checkout vs filling in credit card info on yet another website.</p><a href="https://news.ycombinator.com/item?id=45963813">2025-11-18 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>30 / <a href="https://www.ycombinator.com/companies/spine-ai">Spine AI</a> · Summer 2023 · Qdrant 28.2 ms · HTTP 64 ms</small><h2>Manage a swarm of AI agents to get real work done</h2><section>
+<div class=""><small>Original</small>
+<p>Can&#x27;t (AI) crawlers just use a browser user agent? TL;DR: Yes, but with some more work that the big AI companies can surely manage to implement.</p><a href="https://news.ycombinator.com/item?id=44468112">2025-07-04 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Ask yourself what happens when Claude releases Claude Code 2.0, which just uses AI to self-manage the swarms from a simpler prompt.</p><a href="https://news.ycombinator.com/item?id=45042288">2025-08-27 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Maybe I just set a swarm of AI agents on making me a drop in replacement that is different but with an identical interface.</p><a href="https://news.ycombinator.com/item?id=47272389">2026-03-06 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+</section></article>
+<article class="all missset "><small>31 / <a href="https://www.ycombinator.com/companies/auro-robotics">Auro Robotics</a> · Summer 2015 · Qdrant 25.6 ms · HTTP 60 ms</small><h2>Autonomous shuttles for campus-like environments.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Why do you say that few campuses would benefit? In San Francisco alone, USF, UCSF, SFSU, AAU, and CCA all have shuttles.</p><a href="https://news.ycombinator.com/item?id=18484590">2018-11-19 ↗</a><b>Specificity 2 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>First and only! Plans were developed for an autonomous landing of the American Shuttle to be used in the event of a mishap following Columbia, but were never used.</p><a href="https://news.ycombinator.com/item?id=9841839">2015-07-06 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>32 / <a href="https://www.ycombinator.com/companies/keres">Keres</a> · Fall 2026 · Qdrant 25.39 ms · HTTP 64 ms</small><h2>Kill the drone, keep the jet. Reusable, unmanned, jet fighters.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>For example, if you know there&#x27;s an enemy platoon in that forest, why would you fly a swarm of autonomous tree-avoiding hunter drones there if you can drop some 155mm instead?</p><a href="https://news.ycombinator.com/item?id=40160669">2024-04-25 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>To keep eyes (or IRSTs) on a maneuvering stealth jet you&#x27;re either going to need insane numbers of drones or drones that have similar performance to the jet you&#x27;re tracking.</p><a href="https://news.ycombinator.com/item?id=39736915">2024-03-17 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>33 / <a href="https://www.ycombinator.com/companies/rosebud-ai">Rosebud AI</a> · Summer 2019 · Qdrant 20.96 ms · HTTP 53 ms</small><h2>Vibe code games.</h2><section>
+<div class="win"><small>Original</small>
+<p>Why not just vibe code an engine?</p><a href="https://news.ycombinator.com/item?id=47331569">2026-03-11 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>No one wants _buggy slop code_ for their game, but ultimately no one cares whether is has been hand crafted or vibe-coded.</p><a href="https://news.ycombinator.com/item?id=47261828">2026-03-05 ↗</a><b>Specificity 2 · Humor 0</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>The dog could actually vibe code a game to their liking, but with the wrong input (a keyboard) it&#x27;s a missed opportunity.</p><a href="https://news.ycombinator.com/item?id=47141900">2026-02-24 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+</section></article>
+<article class="all missset "><small>34 / <a href="https://www.ycombinator.com/companies/oro-ai">ORO AI</a> · Fall 2026 · Qdrant 27.79 ms · HTTP 67 ms</small><h2>Simulations where AI learns to run businesses</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>In a world where the AI is so smart that it does not need your judgement, then the business is so smart that it does not need any employees at all.</p><a href="https://news.ycombinator.com/item?id=48405291">2026-06-04 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>And yet another in the 2014 Special, where the police make AI &quot;clones&quot; of a suspect, then interrogate them in a simulation.</p><a href="https://news.ycombinator.com/item?id=35542020">2023-04-12 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>35 / <a href="https://www.ycombinator.com/companies/humwork">Humwork</a> · Spring 2026 · Qdrant 21.27 ms · HTTP 55 ms</small><h2>Human experts as API for AI Agents</h2><section>
+<div class=""><small>Original</small>
+<p>AI Engineer to Software Engineer: Humans writing code is a waste of time, you can only hope to add value by designing agentic workflows</p><a href="https://news.ycombinator.com/item?id=46576109">2026-01-11 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Why does the agent need an API different than the ones we have for humans? (SMTP, IMAP/POP, AWS SES, etc..)</p><a href="https://news.ycombinator.com/item?id=47391334">2026-03-15 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Why does the agent need an API different than the ones we have for humans? (SMTP, IMAP/POP, AWS SES, etc..)</p><a href="https://news.ycombinator.com/item?id=47391334">2026-03-15 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+</section></article>
+<article class="all missset "><small>36 / <a href="https://www.ycombinator.com/companies/terapify">Terapify</a> · Winter 2021 · Qdrant 26.22 ms · HTTP 61 ms</small><h2>Online therapy platform for the Spanish-speaking market</h2><section>
+<div class=""><small>Original</small>
+<p>I am sorry to correct you but in (Spain) Spanish no, in technology it is a fairly recent buzzword that is used mainly in marketing speak.</p><a href="https://news.ycombinator.com/item?id=14157195">2017-04-20 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>I am sorry to correct you but in (Spain) Spanish no, in technology it is a fairly recent buzzword that is used mainly in marketing speak.</p><a href="https://news.ycombinator.com/item?id=14157195">2017-04-20 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I am sorry to correct you but in (Spain) Spanish no, in technology it is a fairly recent buzzword that is used mainly in marketing speak.</p><a href="https://news.ycombinator.com/item?id=14157195">2017-04-20 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>37 / <a href="https://www.ycombinator.com/companies/brainkey">BrainKey</a> · Winter 2019 · Qdrant 29.01 ms · HTTP 59 ms</small><h2>Brain Longevity</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Trying to guess the quality of your water on the longevity of your dog is a great way to end up with brain cysts.</p><a href="https://news.ycombinator.com/item?id=39750027">2024-03-18 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Trying to guess the quality of your water on the longevity of your dog is a great way to end up with brain cysts.</p><a href="https://news.ycombinator.com/item?id=39750027">2024-03-18 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>38 / <a href="https://www.ycombinator.com/companies/feroot-security">Feroot Security</a> · Winter 2021 · Qdrant 23.89 ms · HTTP 59 ms</small><h2>AI-powered Compliance Platform for PCI 4, CCPA, HIPAA, CIPA, 50+ laws</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>I cannot imagine any faculty who would be interested in dealing with PCI or HIPAA compliance in order to use credit cards, or run a health clinic or hospital.</p><a href="https://news.ycombinator.com/item?id=8861048">2015-01-09 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I cannot imagine any faculty who would be interested in dealing with PCI or HIPAA compliance in order to use credit cards, or run a health clinic or hospital.</p><a href="https://news.ycombinator.com/item?id=8861048">2015-01-09 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>39 / <a href="https://www.ycombinator.com/companies/blue">Blue</a> · Summer 2025 · Qdrant 26.07 ms · HTTP 63 ms</small><h2>AI rebuilt coding. We’re rebuilding the phone</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>anyone who spends 10 years writing performance reviews and rebuilding a service they already rebuilt last year, all to collect RSUs, was never going to land us on mars</p><a href="https://news.ycombinator.com/item?id=44887457">2025-08-13 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>If you’re talking about vibe-coding, then an AI agent being able to do 80% of the work is useless .</p><a href="https://news.ycombinator.com/item?id=45191118">2025-09-09 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>40 / <a href="https://www.ycombinator.com/companies/metal-2">Metal</a> · Winter 2023 · Qdrant 23.04 ms · HTTP 58 ms</small><h2>Metal is an AI-driven operating system for fundraising</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>I&#x27;ve always just used my credit card holder (metal) to punch in numbers, due to this heat thing.</p><a href="https://news.ycombinator.com/item?id=33161668">2022-10-11 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>We are looking for someone independently driven who wants to operate like a founder.</p><a href="https://news.ycombinator.com/item?id=48014519">2026-05-04 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>41 / <a href="https://www.ycombinator.com/companies/quell">Quell</a> · Summer 2020 · Qdrant 26.01 ms · HTTP 62 ms</small><h2>Get fit fighting your way through a fantasy world.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>On the right you have to live in a fantasy world to fit in and it seems like virtue signalling is a contest to see who can sound the most insane.</p><a href="https://news.ycombinator.com/item?id=31314910">2022-05-09 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>On the right you have to live in a fantasy world to fit in and it seems like virtue signalling is a contest to see who can sound the most insane.</p><a href="https://news.ycombinator.com/item?id=31314910">2022-05-09 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>42 / <a href="https://www.ycombinator.com/companies/executor">Executor</a> · Summer 2026 · Qdrant 28.66 ms · HTTP 60 ms</small><h2>The open source tool gateway</h2><section>
+<div class=""><small>Original</small>
+<p>Are any of them open source projects that anyone has ever heard of? I don&#x27;t see any.</p><a href="https://news.ycombinator.com/item?id=6869881">2013-12-08 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>And finally, it wasn&#x27;t some open source framework or asynchronous javascript to save the day, it was Amazon Lambda + API Gateway.</p><a href="https://news.ycombinator.com/item?id=11121587">2016-02-17 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>And finally, it wasn&#x27;t some open source framework or asynchronous javascript to save the day, it was Amazon Lambda + API Gateway.</p><a href="https://news.ycombinator.com/item?id=11121587">2016-02-17 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset "><small>43 / <a href="https://www.ycombinator.com/companies/userlens">Userlens</a> · Spring 2026 · Qdrant 25.0 ms · HTTP 57 ms</small><h2>Let agents talk to your customers</h2><section>
+<div class=""><small>Original</small>
+<p>I understand Crowdstrike not talking about their client (as much as I hate their agent).</p><a href="https://news.ycombinator.com/item?id=39262075">2024-02-05 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>Or talked with customer support agents for the program that who told my wife that a formal loan forgiveness application was not required, and would be a waste of time.</p><a href="https://news.ycombinator.com/item?id=19587847">2019-04-05 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>so we can have totally useless &quot;AI&quot; customer service agents where you still have to demand to talk to a human to properly get a problem solved</p><a href="https://news.ycombinator.com/item?id=49349842">2026-08-18 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>44 / <a href="https://www.ycombinator.com/companies/fintool">Fintool</a> · Winter 2023 · Qdrant 32.33 ms · HTTP 67 ms</small><h2>Financial copilot for institutional investors</h2><section>
+<div class=""><small>Original</small>
+<p>For Startups or professional investors or anyone who wants to play around with a financial model typically used by institutional investors.</p><a href="https://news.ycombinator.com/item?id=9821097">2015-07-02 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>For Startups or professional investors or anyone who wants to play around with a financial model typically used by institutional investors.</p><a href="https://news.ycombinator.com/item?id=9821097">2015-07-02 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>For Startups or professional investors or anyone who wants to play around with a financial model typically used by institutional investors.</p><a href="https://news.ycombinator.com/item?id=9821097">2015-07-02 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>45 / <a href="https://www.ycombinator.com/companies/blank-bio">Blank Bio</a> · Summer 2025 · Qdrant 46.63 ms · HTTP 83 ms</small><h2>RNA intelligence for precision medicine</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Why not μRNA, damn it!</p><a href="https://news.ycombinator.com/item?id=41768471">2024-10-07 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>The latest buzzword is precision medicine.</p><a href="https://news.ycombinator.com/item?id=10479354">2015-10-30 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>46 / <a href="https://www.ycombinator.com/companies/voize">voize</a> · Winter 2022 · Qdrant 27.65 ms · HTTP 66 ms</small><h2>We build the AI companion for nurses, to create time for care.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Can’t see any potential AGI doing any waste disposal work or nurse-like caring, or at least not as (relatively) cheap us humans are willing to do it, so those jobs will still be safe.</p><a href="https://news.ycombinator.com/item?id=35842856">2023-05-06 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Now, assume that you (or the society you&#x27;re doing thought experiments on) can&#x27;t actually afford $250,000/year for each and every person who needs nursing home care.</p><a href="https://news.ycombinator.com/item?id=32599048">2022-08-25 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>47 / <a href="https://www.ycombinator.com/companies/stownest">Stownest</a> · Summer 2021 · Qdrant 28.2 ms · HTTP 72 ms</small><h2>Flexible On-Demand Storage Space for Household, SMEs &amp; Travellers.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Superconducting Magnetic Energy Storage (SMES) might be the solution looking for this particular problem.</p><a href="https://news.ycombinator.com/item?id=33185336">2022-10-12 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>In an optimally operating power grid, household storage should be pointless.</p><a href="https://news.ycombinator.com/item?id=10512491">2015-11-05 ↗</a><b>Specificity 0 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>48 / <a href="https://www.ycombinator.com/companies/cargo">Cargo</a> · Summer 2023 · Qdrant 26.85 ms · HTTP 62 ms</small><h2>Build your GTM workforce</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>This looks amazing, can’t wait to play around with it. What’s the story around migrating from GTM?</p><a href="https://news.ycombinator.com/item?id=29491387">2021-12-08 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>We’re hiring our first Founding GTM, someone who wants to architect the entire GTM engine, experiment aggressively, and push the boundaries of AI growth.</p><a href="https://news.ycombinator.com/item?id=46996070">2026-02-12 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all winset "><small>49 / <a href="https://www.ycombinator.com/companies/opencode">OpenCode</a> · Winter 2021 · Qdrant 25.35 ms · HTTP 62 ms</small><h2>The open source AI coding agent</h2><section>
+<div class=""><small>Original</small>
+<p>Would have been even more absurd if code AND PRs were all AI generated by different coding agents</p><a href="https://news.ycombinator.com/item?id=46569976">2026-01-10 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class="win"><small>Keywords</small>
+<p>Agentic coding detractors: &quot;If AI is so great, where all the thriving new open source projects to prove it?&quot;</p><a href="https://news.ycombinator.com/item?id=46368615">2025-12-23 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Agentic coding detractors: &quot;If AI is so great, where all the thriving new open source projects to prove it?&quot;</p><a href="https://news.ycombinator.com/item?id=46368615">2025-12-23 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>50 / <a href="https://www.ycombinator.com/companies/grip">Grip</a> · Summer 2026 · Qdrant 32.25 ms · HTTP 65 ms</small><h2>Robots for waste manipulation</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>The &quot;humans can be manipulated&quot; is the only thing to worry about, and you don&#x27;t need robots for that, other humans have been trying hardest to do it just fine for millennia.</p><a href="https://news.ycombinator.com/item?id=47865146">2026-04-22 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>The &quot;intellligent&quot; robot is always a useless waste of time.</p><a href="https://news.ycombinator.com/item?id=39778023">2024-03-21 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>51 / <a href="https://www.ycombinator.com/companies/taobotics">Taobotics</a> · Winter 2019 · Qdrant 37.71 ms · HTTP 74 ms</small><h2>Autonomous robots for retails.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>Just wait until they uplink to US Robotics for their software update.</p><a href="https://news.ycombinator.com/item?id=456677">2009-01-29 ↗</a><b>Specificity 1 · Humor 2</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Autonomous robots with spinning blades. What could go wrong?</p><a href="https://news.ycombinator.com/item?id=14063708">2017-04-07 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>52 / <a href="https://www.ycombinator.com/companies/celltype">CellType</a> · Winter 2026 · Qdrant 27.73 ms · HTTP 66 ms</small><h2>The agentic drug company. We simulate human biology.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>I just used it to research a problem in simulated biological evolution, and it did the job wonderfully.</p><a href="https://news.ycombinator.com/item?id=32073572">2022-07-12 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Humans will never live among the stars as the meat bags we are; far more likely we etch a simulated human consciousness into a new medium than adapt this biology.</p><a href="https://news.ycombinator.com/item?id=27895354">2021-07-20 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset jokeset"><small>53 / <a href="https://www.ycombinator.com/companies/datoric">Datoric</a> · Summer 2026 · Qdrant 37.77 ms · HTTP 96 ms</small><h2>The training data R&amp;D engine for physical AI</h2><section>
+<div class=""><small>Original</small>
+<p>Who wouldn&#x27;t these days. Just assume if a company has your data it&#x27;s training AI on it.</p><a href="https://news.ycombinator.com/item?id=47839487">2026-04-20 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class="win"><small>Keywords</small>
+<p>If only there was a rich 3-dimensional physical environment we could draw training data from.</p><a href="https://news.ycombinator.com/item?id=41376182">2024-08-28 ↗</a><b>Specificity 2 · Humor 2</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>AI-grifters: &quot;why bother using yet another search engine? In a few weeks {{preferred LLM}} will be trained on the underlying data&quot;</p><a href="https://news.ycombinator.com/item?id=44856107">2025-08-10 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>54 / <a href="https://www.ycombinator.com/companies/the-subvocal-company">The Subvocal Company</a> · Fall 2026 · Qdrant 25.56 ms · HTTP 64 ms</small><h2>Talk to your computer without making a sound</h2><section>
+<div class="win"><small>Original</small>
+<p>I think it&#x27;s absurd to be talking about your inner monologue &quot;making sounds&quot;</p><a href="https://news.ycombinator.com/item?id=31155876">2022-04-25 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>In lighter SF, I always thought that William Shatner making the computer blow up by talking to it was ridiculous.</p><a href="https://news.ycombinator.com/item?id=37745355">2023-10-02 ↗</a><b>Specificity 1 · Humor 2</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>My first boss talked about the horror of the university computer lab full of them before they turned all the sounds off (as well as the absurd cost of outfitting that lab).</p><a href="https://news.ycombinator.com/item?id=41558765">2024-09-16 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>55 / <a href="https://www.ycombinator.com/companies/oma-care">Oma Care</a> · Winter 2024 · Qdrant 26.5 ms · HTTP 65 ms</small><h2>Get paid for taking care of your parents.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>How is this mental illness? Unless she’s actually harming herself by living frugally and taking care of her parents I don’t see this as illness.</p><a href="https://news.ycombinator.com/item?id=20133540">2019-06-08 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Somehow taking care of parents is a waste of life, but finding new ways to sling ads on the web (e.g. working at Google/Alphabet or Facebook/Meta) is not?</p><a href="https://news.ycombinator.com/item?id=29436190">2021-12-03 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>56 / <a href="https://www.ycombinator.com/companies/rainbrand">Rainbrand</a> · Spring 2026 · Qdrant 38.14 ms · HTTP 72 ms</small><h2>Brand infrastructure for teams and their agents.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>This is amazing work! sharing context across a team of humans and agents is a real problem that we are investigating.</p><a href="https://news.ycombinator.com/item?id=48056543">2026-05-07 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>Google me.&quot; From there, they will just use their existing infrastructure and branding.</p><a href="https://news.ycombinator.com/item?id=2314554">2011-03-11 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<article class="all missset "><small>57 / <a href="https://www.ycombinator.com/companies/minimal-ai">Minimal AI</a> · Summer 2025 · Qdrant 13.99 ms · HTTP 48 ms</small><h2>AI Agents for E-commerce Customer Support</h2><section>
+<div class=""><small>Original</small>
+<p>Sounds like this is only for AI or something. Does it support normal usage or only &quot;&quot;&quot;agents&quot;&quot;&quot;?</p><a href="https://news.ycombinator.com/item?id=47799622">2026-04-16 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>Welcome to the life of any consultant/support agent/open source maintainer ever.</p><a href="https://news.ycombinator.com/item?id=41318867">2024-08-22 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>I work for an e-commerce company in Canada. Essentially a glorified custom shopify site.</p><a href="https://news.ycombinator.com/item?id=15257853">2017-09-15 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>58 / <a href="https://www.ycombinator.com/companies/deepaware-ai-robotics-center-of-silicon-valley">DeepAware AI (Robotics Center of Silicon Valley)</a> · Summer 2025 · Qdrant 23.08 ms · HTTP 65 ms</small><h2>Robots, parts &amp; RL envs &amp; evals - delivered in 48 hrs / pickup in SF.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>That&#x27;s the part I maybe don&#x27;t quite understand, why would you pour a lot of money and resources into something that is stochastic at best?</p><a href="https://news.ycombinator.com/item?id=49175731">2026-08-04 ↗</a><b>Specificity 0 · Humor 0</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>The one by my house in Seattle was REALLY good. And had a good selection of misc. robotics parts (even if at ridiculous prices).</p><a href="https://news.ycombinator.com/item?id=13606774">2017-02-09 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+</section></article>
+<article class="all winset "><small>59 / <a href="https://www.ycombinator.com/companies/intelligence-factory">Intelligence Factory</a> · Spring 2026 · Qdrant 8.06 ms · HTTP 38 ms</small><h2>Human Intelligence for Robots</h2><section>
+<div class=""><small>Original</small>
+<p>Like saying robots will never reach human-level dexterity. Might be true, but so what?</p><a href="https://news.ycombinator.com/item?id=40003343">2024-04-11 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class=""><small>Keywords</small>
+<p>We wouldn&#x27;t want to sterilize all humans just because intelligent robots appear and we feel our life has become relatively worthless.</p><a href="https://news.ycombinator.com/item?id=10246304">2015-09-20 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+<div class="win"><small>Hybrid</small>
+<p>Thinking human brains are the pinnacle of intelligence is ridiculous.</p><a href="https://news.ycombinator.com/item?id=8146504">2014-08-07 ↗</a><b>Specificity 2 · Humor 1</b>
+</div>
+</section></article>
+<article class="all missset "><small>60 / <a href="https://www.ycombinator.com/companies/naborly">Naborly</a> · Winter 2018 · Qdrant 27.43 ms · HTTP 61 ms</small><h2>A credit bureau for the renting generation.</h2><section>
+<div class=""><small>Original</small>
+<p>No result</p>
+</div>
+<div class=""><small>Keywords</small>
+<p>This is like people who say &quot;well, if you don&#x27;t like how the credit bureau&#x27;s operate, just don&#x27;t use credit!</p><a href="https://news.ycombinator.com/item?id=22426002">2020-02-26 ↗</a><b>Specificity 1 · Humor 1</b>
+</div>
+<div class=""><small>Hybrid</small>
+<p>It&#x27;s pretty atypical to pay rent via credit card (without insane unjustifiable fees) in the US too.</p><a href="https://news.ycombinator.com/item?id=9919947">2015-07-21 ↗</a><b>Specificity 1 · Humor 0</b>
+</div>
+</section></article>
+<script>for(const b of document.querySelectorAll('button'))b.onclick=()=>{document.querySelector('.active').classList.remove('active');b.classList.add('active');for(const a of document.querySelectorAll('article'))a.hidden=b.dataset.mode!=='all'&&!a.classList.contains(b.dataset.mode+'set')}</script></html>

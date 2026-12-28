@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+.env*
+.vercel/
+__pycache__/
+.ruff_cache/
+*.pyc
+*.key
+.upload.json
+.local/
+model_assets/

@@ -1,0 +1,14 @@
+duckdb==2.0.1
+fastapi==0.168.4
+huggingface-hub==0.36.2
+numpy==2.5.5
+orjson==3.13.0
+playwright==1.66.1
+pyarrow==27.0.0
+pydantic==2.14.4
+requests==2.34.2
+safetensors==0.8.0
+snowballstemmer==3.2.1
+tokenizers==0.22.2
+uvicorn==0.58.0
+onnxruntime==1.32.0

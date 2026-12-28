@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Pitch your idea. Find a real Hacker News comment that tears it apart. Search 6.27 million excerpts with Qdrant." />
+    <title>Hater News · Find your first hater</title>
+    <link rel="icon" href="heckler.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="showcase.css" />
+    <script defer src="app.js"></script>
+    <script defer src="showcase.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><span>H↓</span>Hater News</div>
+      <nav>
+        <button id="about">How it works</button><img src="q.svg" alt="Qdrant" />
+      </nav>
+    </header>
+    <main>
+      <section id="prompt">
+        <div id="intro">
+          <img src="heckler.svg" alt="" width="96" height="80" />
+          <h1>
+            Someone on Hacker News<br />
+            already <em>hates</em> your idea.
+          </h1>
+          <p class="lead">
+            Describe it in a few words. Find a real comment tearing it apart.
+          </p>
+        </div>
+        <form id="form">
+          <div class="box">
+            <input
+              id="pitch"
+              name="pitch"
+              maxlength="240"
+              aria-label="Your idea"
+              placeholder="Uber for dogs"
+              autocomplete="off"
+              enterkeyhint="go"
+            />
+            <button id="go">Find my hater ↗</button>
+          </div>
+        </form>
+        <small class="privacy"
+          >Ideas may be sent to OpenRouter. Skip confidential details.</small
+        >
+      </section>
+      <section id="desk" hidden>
+        <div id="loading" role="status" hidden>Looking for objections…</div>
+        <div id="output" role="status"></div>
+        <div id="matches" hidden>
+          <div id="toolbar">
+            <select id="until" aria-label="Search comments from">
+              <option value="2026">All years</option>
+              <option value="2022">Before 2023</option>
+              <option value="2019">Before 2020</option>
+              <option value="2014">Before 2015</option>
+              <option value="2009">Before 2010</option>
+            </select>
+            <button id="details"></button>
+          </div>
+          <ol id="comments" aria-label="Hacker News comments"></ol>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Independent parody · No affiliation with Hacker News or YC</span>
+      <button id="backTop" hidden>Back to top ↑</button>
+    </footer>
+    <dialog id="modal">
+      <button id="close" aria-label="Close">×</button>
+      <div id="notes"></div>
+    </dialog>
+  </body>
+</html>

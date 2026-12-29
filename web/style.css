@@ -1,8 +1,10 @@
 @font-face {
+  font-display: swap;
   font-family: Mona;
   src: url(mona.ttf);
 }
 @font-face {
+  font-display: swap;
   font-family: Book;
   src: url(italic.ttf);
 }

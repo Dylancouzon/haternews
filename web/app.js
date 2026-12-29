@@ -2,11 +2,6 @@
 const $ = (id) => document.getElementById(id),
   art = new Image();
 art.src = "heckler.svg";
-const ready = Promise.all([
-  art.decode(),
-  document.fonts.load("800 48px Mona"),
-  document.fonts.load("550 48px Mona"),
-]);
 let last = null,
   index = 0,
   ticket = 0;
@@ -89,7 +84,8 @@ function poster(hit, pitch) {
   rect(58, 52, 1084, 258, ink);
   mono("01  /  MY BIG IDEA", 98, 115, 27, "#ffa887");
   fit(pitch, 96, 132, 995, 143, 62, 800, cream);
-  ctx.drawImage(art, 74, 329, 199, 166);
+  if (art.complete && art.naturalWidth) ctx.drawImage(art, 74, 329, 199, 166);
+  else line("H↓", 92, 455, "bold 110px sans-serif");
   mono("02  /  HACKER NEWS", 305, 404, 28);
   line(d, 304, 464, "800 53px Mona");
   ctx.beginPath();
@@ -206,13 +202,15 @@ function engineTime(ms) {
   return ms < 0.1 ? "<0.1 ms" : Number(ms.toFixed(1)) + " ms";
 }
 let request;
-async function run() {
+async function run(retry = false) {
   const text = $("pitch").value.trim() || $("pitch").placeholder;
-  if (text !== last?.pitch) $("until").value = "2026";
+  if (text !== last?.pitch && !retry) $("until").value = "2026";
   const until = +$("until").value;
   const id = ++ticket;
   request?.abort();
-  request = new AbortController();
+  const controller = new AbortController();
+  request = controller;
+  const timeout = setTimeout(() => controller.abort(), 10000);
   $("pitch").blur();
   document.body.classList.add("searched");
   $("intro").hidden = true;
@@ -229,11 +227,11 @@ async function run() {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ text, until }),
-      signal: request.signal,
+      signal: controller.signal,
     });
     const data = await res.json();
     data.elapsed = performance.now() - started;
-    await ready;
+    // Text results never depend on poster artwork or web fonts.
     if (id !== ticket) return;
     if (!res.ok)
       throw Error(
@@ -247,9 +245,22 @@ async function run() {
   } catch (e) {
     if (id === ticket) {
       last = null;
-      $("output").textContent = e.message;
+      const offline = e instanceof TypeError || e instanceof SyntaxError;
+      const timedOut = controller.signal.aborted;
+      $("output").textContent = timedOut
+        ? "Search timed out. "
+        : offline
+          ? "Could not reach Hater News. "
+          : e.message;
+      if (offline || timedOut) {
+        $("output").append(button("Try again", () => {
+          $("pitch").value = text;
+          run(true);
+        }));
+      }
     }
   } finally {
+    clearTimeout(timeout);
     if (id === ticket) {
       $("loading").hidden = true;
       $("go").disabled = false;
